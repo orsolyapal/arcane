@@ -1,0 +1,171 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    background-image: url("../img/kepek/kepek/back.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+html {
+    font-size: 14px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+@media screen and (min-width: 601px) {
+   .fejlec .mobiloskep {
+    display:none;
+   }
+   .fejlec .desktoposkep {
+    display:block;
+   }
+
+   .menu {
+    width: 25%;
+    position: absolute;
+    left: 0;
+    top:0;
+    bottom: 0;
+   }
+
+   .menu ul li {
+    width: 100%;
+    border-bottom: 1px solid #232323;
+   }
+
+   .menu li a {
+    padding: 20px;
+   }
+
+   .kepdoboz {
+    font-size: 1.2rem;
+    color: #ddd;
+    width: 75%;
+    float: right;
+    margin-bottom: 20px;
+    text-align: justify;
+   }
+
+   .kepdoboz::after {
+    content: "";
+    clear:both;
+    display: table;
+   }
+
+   .kepdoboz img {
+    float: left;
+    width: 50%;
+    margin: 0 10px;
+   }
+}
+
+@media screen and (max-width: 600px) {
+    .fejlec .mobiloskep {
+        display:block;
+   }
+   .fejlec .desktoposkep {
+    display: none;
+   }
+
+   .menu {
+    position: sticky;
+    top:0;
+    width: 100%;
+    background-color: black;
+   }
+
+   .menu ul::after {
+    display: table;
+    clear: both;
+    content: "";
+   }
+
+   .menu ul li {
+    float:left;
+    width:25%;
+    border: 1px solid #232323;
+   }
+
+   .menu li a {
+    padding: 5px;
+   }
+
+   .kepdoboz {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #ddd;
+    text-align: justify;
+    margin-bottom: 20px;
+   }
+
+   .kepdoboz img {
+    width: 100%;
+   }
+}
+
+#kontener {
+    max-width: 1200px;
+    width: 70%;
+    margin: 0 auto;
+    background-color: black;
+    color: orange;
+}
+
+#kontenerx::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.fejlec h1 {
+    text-align: center;
+    font-size: 2rem;
+    padding: 10px;
+}
+
+.fejlec img {
+    width: 100%;
+}
+
+.vezerles {
+    position: relative;
+}
+
+.vezerles::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.menu ul {
+    list-style: none;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+}
+
+
+
+.menu li a {
+    width: 100%;
+    text-decoration: none;
+    color: orange;
+    display:inline-block;
+}
+
+.menu li a:hover {
+    color: white;
+    cursor: pointer;
+}
+
+.kepdoboz p {
+    padding: 10px;
+}
+
+
+
